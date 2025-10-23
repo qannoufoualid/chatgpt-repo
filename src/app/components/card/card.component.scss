@@ -1,0 +1,44 @@
+:host {
+  display: block;
+}
+
+.app-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.06);
+  transition: box-shadow 0.2s ease;
+
+  &--level-0 {
+    background-color: #ffffff;
+  }
+
+  &--level-1 {
+    background-color: #f8f9ff;
+  }
+}
+
+.app-card__header {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-card__body {
+  display: block;
+
+  &--padded {
+    padding: 20px;
+  }
+}
+
+:host(.app-card-container--level-1) {
+  padding-left: 16px;
+}
+
+:host(.app-card-container--level-0) {
+  padding-left: 0;
+}

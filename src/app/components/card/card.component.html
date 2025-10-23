@@ -1,0 +1,15 @@
+<div
+  class="app-card"
+  [class.app-card--level-0]="level() === 0"
+  [class.app-card--level-1]="level() === 1"
+>
+  @if (hasHeaderContent()) {
+    <div class="app-card__header">
+      <ng-content select="[card-header]"></ng-content>
+    </div>
+  }
+  <div class="app-card__body" [class.app-card__body--padded]="padBody()">
+    <ng-content select="[card-body]"></ng-content>
+    <ng-content select=":not([card-header]):not([card-body])"></ng-content>
+  </div>
+</div>
